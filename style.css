@@ -19,3 +19,17 @@ color: white;}
 form{border: 1px solid gray;
 border-radius: 10px;
 box-shadow: 2px 3px 4px gray;}
+ .dark{
+        background-color: black;
+        color: white;
+        .card{
+            background-color: #333;
+            color: white;
+        }
+     }
+      #button{
+        background-color: blue;
+        color: aliceblue;
+        border-radius: 10px;
+
+     }
